@@ -566,455 +566,155 @@ p {
 
 
 
-```css
+
 /* =====================================
-   MORGENPFOTE – RESPONSIVE DESIGN
+   MORGENPFOTE – HANDY-ANPASSUNG
    ===================================== */
 
-* {
-    box-sizing: border-box;
-}
-
-body {
-    background-color: #F9F7F0;
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    overflow-x: hidden;
-    margin: 0;
-    padding: 0;
-    color: #55654B;
-}
-
-img,
-video {
+/* Bilder passen sich der verfügbaren Breite an */
+img, video {
     max-width: 100%;
     height: auto;
 }
 
-/* =====================================
-   NAVIGATION
-   ===================================== */
-
-.angebote-link,
-.index,
-.ich,
-.preis,
-.home,
-.preis2,
-.angebote-link2,
-.sprachbutton,
-.sprachbutton6 {
-    position: static;
-    color: #55654B;
-    font-size: clamp(13px, 1.4vw, 20px);
-}
-
-.sprachbutton,
-.sprachbutton6 {
-    background: #55654B;
-    color: white;
-    border: none;
-    border-radius: 20px;
-    padding: 9px 16px;
-    cursor: pointer;
-}
-
-/* Navigationselemente bleiben nebeneinander,
-   sofern sie in einem gemeinsamen Container liegen. */
-
-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px 25px;
-    width: 100%;
-    padding: 20px 15px;
-}
-
-nav a {
-    color: #55654B;
-    text-decoration: none;
-    white-space: nowrap;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-/* =====================================
-   LOGO UND BILDER
-   ===================================== */
-
-.logo {
-    display: block;
-    width: 100%;
-    max-width: 230px;
-    height: auto;
-    margin: 0 auto;
-}
-
-.breitbild {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
+.breitbild,
 .bild0,
 .img,
 .picture,
 .mein-video {
     display: block;
     width: 100%;
-    max-width: 1000px;
-    height: auto;
-    margin: 30px auto;
-}
-
-.meistern {
-    display: block;
-    width: 100%;
-    max-width: 300px;
-    margin: 30px auto;
-}
-
-.bild2 {
-    display: block;
     max-width: 100%;
-    margin: 0 auto;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-/* =====================================
-   TEXTE
-   ===================================== */
-
-p {
-    text-align: center;
-    font-size: clamp(28px, 4vw, 60px);
-    color: #55654B;
-    font-weight: 700;
-    margin: 70px auto 30px;
-    width: calc(100% - 40px);
-    max-width: 1100px;
-    transform: none;
-}
-
-.p1 {
-    text-align: center;
-    font-size: clamp(25px, 3.5vw, 45px);
-    color: #D6C3A5;
-    margin: 70px auto;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-    transform: none;
-}
-
-.zitat {
-    font-style: italic;
-    font-size: clamp(20px, 2.5vw, 35px);
-    color: #55654B;
-    text-align: center;
-    margin: 70px auto 30px;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-    font-weight: 700;
-}
-
-.starttext {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: clamp(16px, 2vw, 25px);
-    color: #55654B;
-    font-weight: 400;
-    margin: 30px auto 80px;
-    line-height: 1.8;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-}
-
-.hinweis {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: clamp(16px, 2vw, 25px);
-    color: #808080;
-    margin: 40px auto;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-}
-
-.motivationstext {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: clamp(16px, 2vw, 25px);
-    color: #55654B;
-    font-weight: 700;
-    margin: 70px auto;
-    line-height: 1.5;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-}
-
-.training,
-.dog,
-.mich {
-    text-align: center;
-    font-size: clamp(28px, 4vw, 60px);
-    color: #55654B;
-    font-weight: 700;
-    margin: 70px auto 30px;
-    width: calc(100% - 40px);
-}
-
-.HundMensch {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: clamp(20px, 2.5vw, 30px);
-    color: #D6C3A5;
-    font-weight: 700;
-    margin: 45px auto;
-    width: calc(100% - 40px);
-}
-
-.text {
-    text-align: center;
-    font-size: 20px;
-    color: #808080;
-    font-weight: 200;
-    margin: 10px auto;
-    font-family: Arial, Helvetica, sans-serif;
-    max-width: 900px;
-    width: calc(100% - 40px);
-}
-
-.text5,
-.lösungen {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: clamp(16px, 1.6vw, 20px);
-    color: #55654B;
-    font-weight: 450;
-    margin: 10px auto;
-    line-height: 2;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-}
-
-.grossertitel {
-    font-size: 25px;
-    color: #D6C3A5;
-    text-align: center;
-    margin: 40px auto 0;
-    font-weight: 700;
-}
-
-.video1,
-.video5 {
-    font-size: clamp(22px, 2.5vw, 33px);
-    color: #D6C3A5;
-    text-align: center;
-    margin: 80px auto 20px;
-    font-weight: 700;
-}
-
-.email {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: clamp(20px, 2.5vw, 30px);
-    color: #899B9A;
-    font-weight: 700;
-    margin: 45px auto;
-}
-
-.emailadresse {
-    display: block;
-    width: calc(100% - 40px);
-    text-align: center;
-    font-size: 25px;
-    margin: 40px auto;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #55654B;
-    overflow-wrap: anywhere;
-}
-
-.weiter {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: 20px;
-    color: #D6C3A5;
-    font-weight: 700;
-    margin: 10px auto;
-}
-
-.mich {
-    text-align: center;
-    color: #55654B;
-}
-
-.text6 {
-    text-align: center;
-    color: #55654B;
-    font-size: clamp(16px, 2vw, 25px);
-    margin: 60px auto;
-    font-family: Arial, Helvetica, sans-serif;
-    max-width: 1000px;
-    width: calc(100% - 40px);
-}
-
-.hund {
-    text-align: center;
-    color: #55654B;
-    font-size: 20px;
-    margin: 10px auto;
-}
-
-.brief {
-    font-size: 20px;
-}
-
-.Fragen {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-size: 15px;
-    color: #899B9A;
-    font-weight: 700;
-    margin: 80px auto;
-}
-
-.senden,
-.kontaktieren,
-.info {
-    display: block;
-    width: calc(100% - 40px);
-    text-align: center;
-    margin: 20px auto;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-.senden {
-    font-size: 17px;
-    color: #55654B;
-}
-
-.kontaktieren {
-    font-size: 18px;
-    color: #899B9A;
-    margin-top: 60px;
-}
-
-.info {
-    font-size: 20px;
-    color: #55654B;
-}
-
-/* =====================================
-   BILDERGALERIE
-   ===================================== */
-
+/* Bildergalerie */
 .bild1 {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    justify-items: center;
-    align-items: center;
     gap: 15px;
     width: 100%;
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 10px;
+    padding: 15px;
 }
 
 .bild1 img {
+    display: block;
     width: 100%;
-    max-width: 400px;
-    height: 350px;
+    height: auto;
+    aspect-ratio: 4 / 3;
     object-fit: contain;
 }
 
-.bild1 a img {
-    transition: transform 0.3s ease;
+/* Texte mittig */
+p,
+.p1,
+.zitat,
+.starttext,
+.hinweis,
+.motivationstext,
+.training,
+.HundMensch,
+.text,
+.text5,
+.text6 {
+    max-width: 100%;
+    width: calc(100% - 32px);
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    transform: none;
 }
 
-.bild1 a:hover img {
-    transform: scale(1.04);
+/* Navigation */
+nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(5px, 1.5vw, 20px);
+    width: 100%;
+    padding: 12px 8px;
+    overflow: visible;
 }
 
-.dogwalking {
-    width: 100px;
-    height: 50px;
-    display: block;
-    cursor: pointer;
-}
-
-/* =====================================
-   WEITERE ELEMENTE
-   ===================================== */
-
-.adresse {
-    position: static;
-    display: block;
-    text-decoration: none;
-    color: #8b6f47;
-    font-size: 15px;
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 20px;
-    transition: transform 0.25s ease;
-    transform-origin: left center;
-}
-
-.adresse:hover {
-    transform: scale(1.05);
-}
-
-.location-text {
-    position: static;
-    display: block;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    font-weight: 545;
-    color: #4f391acf;
-    margin: 20px;
-}
-
-.location-link {
+nav a {
+    position: static !important;
     display: inline-block;
-    text-decoration: none;
+    white-space: nowrap;
+    font-size: clamp(10px, 1.3vw, 18px);
+    margin: 0;
 }
 
-.location-link:hover .location-text {
-    transform: scale(1.05);
+/* Alle bisherigen absoluten Menüpositionen aufheben */
+.angebote-link,
+.angebote-link2,
+.index,
+.home,
+.ich,
+.preis,
+.preis2,
+.sprachbutton,
+.sprachbutton6 {
+    position: static;
+    margin: 0;
+    white-space: nowrap;
+    font-size: clamp(10px, 1.3vw, 18px);
 }
 
-.kaestchen {
-    background-color: #fffdf9;
-    border: 2px solid #b69a7b;
-    border-radius: 15px;
-    padding: 25px;
-    margin: 50px auto 20px;
-    width: calc(100% - 40px);
-    max-width: 1000px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    background:
-        radial-gradient(at 15% 20%, #e0f5e9 0%, transparent 30%),
-        radial-gradient(at 85% 75%, #e0f5e9 0%, transparent 25%),
-        radial-gradient(at 75% 15%, #eaf8ef 0%, transparent 20%),
-        radial-gradient(at 25% 85%, #eaf8ef 0%, transparent 25%),
-        #fffdf9;
-}
+/* Handy im Hochformat */
+@media (max-width: 600px) {
 
-.en {
-    display: none;
-}
+    body {
+        overflow-x: hidden;
+    }
 
-/* =====================================
-   TABLET
-   ===================================== */
+    /* Navigation bleibt in einer Zeile */
+    nav {
+        flex-wrap: nowrap;
+        justify-content: space-evenly;
+        gap: 3px;
+        padding: 10px 4px;
+    }
 
-@media (max-width: 900px) {
+    nav a,
+    .angebote-link,
+    .angebote-link2,
+    .index,
+    .home,
+    .ich,
+    .preis,
+    .preis2 {
+        font-size: clamp(8px, 2.5vw, 12px);
+    }
 
+    .sprachbutton,
+    .sprachbutton6 {
+        font-size: 10px;
+        padding: 5px 7px;
+    }
+
+    /* Bilder werden schmaler und kleiner */
     .bild1 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 12px 20px;
     }
 
     .bild1 img {
-        height: 300px;
+        width: 100%;
+        max-width: 320px;
+        aspect-ratio: 3 / 4;
+        height: auto;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    .logo {
+        max-width: 140px;
+        margin: 0 auto;
     }
 
     .mein-video,
@@ -1022,55 +722,76 @@ p {
     .img,
     .picture {
         width: calc(100% - 30px);
-    }
-
-}
-
-/* =====================================
-   HANDY
-   ===================================== */
-
-@media (max-width: 600px) {
-
-    nav {
-        gap: 10px 14px;
-        padding: 15px 10px;
-    }
-
-    .bild1 {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .bild1 img {
         max-width: 100%;
         height: auto;
     }
 
-    .logo {
-        max-width: 160px;
-        margin: 0 auto;
+    p {
+        font-size: clamp(23px, 7vw, 32px);
     }
 
-    .kaestchen {
-        padding: 15px;
-        margin: 30px auto 15px;
-        width: calc(100% - 24px);
+    .training,
+    .dog,
+    .mich {
+        font-size: clamp(24px, 7vw, 34px);
+    }
+
+    .p1 {
+        font-size: clamp(20px, 6vw, 28px);
+    }
+
+    .zitat {
+        font-size: clamp(18px, 5vw, 24px);
+    }
+
+    .starttext,
+    .motivationstext,
+    .text5,
+    .text6,
+    .hinweis {
+        font-size: 16px;
+        line-height: 1.7;
     }
 
     .HundMensch {
-        margin-top: 30px;
+        font-size: 21px;
+    }
+
+    .kaestchen {
+        width: calc(100% - 24px);
+        margin: 20px auto;
+        padding: 15px;
     }
 
     .emailadresse {
-        font-size: 18px;
+        font-size: 16px;
+        overflow-wrap: anywhere;
     }
-
-    .adresse,
-    .location-text {
-        margin: 15px;
-    }
-
 }
-```
+
+/* Sehr schmale Handys */
+@media (max-width: 380px) {
+    nav {
+        gap: 2px;
+        padding: 8px 2px;
+    }
+
+    nav a,
+    .angebote-link,
+    .angebote-link2,
+    .index,
+    .home,
+    .ich,
+    .preis,
+    .preis2 {
+        font-size: 8px;
+    }
+
+    .sprachbutton,
+    .sprachbutton6 {
+        font-size: 9px;
+        padding: 4px 5px;
+    }
+}
+
 
