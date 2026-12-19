@@ -567,231 +567,103 @@ p {
 
 
 
-/* =====================================
-   MORGENPFOTE – HANDY-ANPASSUNG
-   ===================================== */
 
-/* Bilder passen sich der verfügbaren Breite an */
-img, video {
-    max-width: 100%;
-    height: auto;
-}
+/* =================================
+   KOPFBEREICH – QUERFORMAT
+================================= */
 
-.breitbild,
-.bild0,
-.img,
-.picture,
-.mein-video {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Bildergalerie */
-.bild1 {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 15px;
-    width: 100%;
-    padding: 15px;
-}
-
-.bild1 img {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 3;
-    object-fit: contain;
-}
-
-/* Texte mittig */
-p,
-.p1,
-.zitat,
-.starttext,
-.hinweis,
-.motivationstext,
-.training,
-.HundMensch,
-.text,
-.text5,
-.text6 {
-    max-width: 100%;
-    width: calc(100% - 32px);
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-    transform: none;
-}
-
-/* Navigation */
-nav {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: center;
-    align-items: center;
-    gap: clamp(5px, 1.5vw, 20px);
-    width: 100%;
-    padding: 12px 8px;
-    overflow: visible;
-}
-
-nav a {
-    position: static !important;
-    display: inline-block;
-    white-space: nowrap;
-    font-size: clamp(10px, 1.3vw, 18px);
-    margin: 0;
-}
-
-/* Alle bisherigen absoluten Menüpositionen aufheben */
-.angebote-link,
-.angebote-link2,
-.index,
-.home,
-.ich,
-.preis,
-.preis2,
-.sprachbutton,
-.sprachbutton6 {
-    position: static;
-    margin: 0;
-    white-space: nowrap;
-    font-size: clamp(10px, 1.3vw, 18px);
-}
-
-/* Handy im Hochformat */
-@media (max-width: 600px) {
-
-    body {
-        overflow-x: hidden;
-    }
-
-    /* Navigation bleibt in einer Zeile */
-    nav {
-        flex-wrap: nowrap;
-        justify-content: space-evenly;
-        gap: 3px;
-        padding: 10px 4px;
-    }
-
-    nav a,
-    .angebote-link,
-    .angebote-link2,
-    .index,
-    .home,
-    .ich,
-    .preis,
-    .preis2 {
-        font-size: clamp(8px, 2.5vw, 12px);
-    }
-
-    .sprachbutton,
-    .sprachbutton6 {
-        font-size: 10px;
-        padding: 5px 7px;
-    }
-
-    /* Bilder werden schmaler und kleiner */
-    .bild1 {
-        grid-template-columns: 1fr;
-        gap: 15px;
-        padding: 12px 20px;
-    }
-
-    .bild1 img {
-        width: 100%;
-        max-width: 320px;
-        aspect-ratio: 3 / 4;
-        height: auto;
-        object-fit: contain;
-        margin: 0 auto;
-    }
+@media (orientation: landscape) {
 
     .logo {
-        max-width: 140px;
-        margin: 0 auto;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        width: 180px;
+        max-width: 20vw;
     }
 
-    .mein-video,
-    .bild0,
-    .img,
-    .picture {
-        width: calc(100% - 30px);
-        max-width: 100%;
-        height: auto;
-    }
-
-    p {
-        font-size: clamp(23px, 7vw, 32px);
-    }
-
-    .training,
-    .dog,
-    .mich {
-        font-size: clamp(24px, 7vw, 34px);
-    }
-
-    .p1 {
-        font-size: clamp(20px, 6vw, 28px);
-    }
-
-    .zitat {
-        font-size: clamp(18px, 5vw, 24px);
-    }
-
-    .starttext,
-    .motivationstext,
-    .text5,
-    .text6,
-    .hinweis {
-        font-size: 16px;
-        line-height: 1.7;
-    }
-
-    .HundMensch {
-        font-size: 21px;
-    }
-
-    .kaestchen {
-        width: calc(100% - 24px);
-        margin: 20px auto;
-        padding: 15px;
-    }
-
-    .emailadresse {
-        font-size: 16px;
-        overflow-wrap: anywhere;
-    }
-}
-
-/* Sehr schmale Handys */
-@media (max-width: 380px) {
-    nav {
-        gap: 2px;
-        padding: 8px 2px;
-    }
-
-    nav a,
-    .angebote-link,
-    .angebote-link2,
     .index,
     .home,
     .ich,
     .preis,
-    .preis2 {
-        font-size: 8px;
+    .preis2,
+    .angebote-link,
+    .angebote-link2 {
+        position: absolute;
+        top: 35px;
+        right: auto;
+        font-size: clamp(11px, 1.3vw, 20px);
+    }
+
+    .index { left: 230px; }
+    .home { left: 330px; }
+    .angebote-link { left: 430px; }
+    .angebote-link2 { left: 430px; }
+    .ich { left: 550px; }
+    .preis { left: 650px; }
+    .preis2 { left: 650px; }
+
+    .adresse,
+    .location-text {
+        position: absolute;
+        top: 190px;
+        left: 20px;
+        right: auto;
+        margin-top: 0;
+        font-size: clamp(10px, 1vw, 15px);
     }
 
     .sprachbutton,
     .sprachbutton6 {
-        font-size: 9px;
-        padding: 4px 5px;
+        position: absolute;
+        top: 25px;
+        right: 20px;
+        font-size: clamp(10px, 1vw, 15px);
     }
 }
 
+/* =================================
+   KOPFBEREICH – HOCHFORMAT
+================================= */
+
+@media (orientation: portrait) {
+
+    .logo {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(160px, 35vw);
+        max-width: 100%;
+        margin: 10px 0 0 10px;
+    }
+
+    .index,
+    .home,
+    .ich,
+    .preis,
+    .preis2,
+    .angebote-link,
+    .angebote-link2 {
+        position: static;
+        display: inline-block;
+        font-size: clamp(9px, 2.5vw, 13px);
+        margin: 4px;
+    }
+
+    .adresse,
+    .location-text {
+        position: static;
+        display: block;
+        margin: 5px 0 0 10px;
+        font-size: clamp(10px, 2.5vw, 14px);
+    }
+
+    .sprachbutton,
+    .sprachbutton6 {
+        position: static;
+        display: inline-block;
+        font-size: clamp(9px, 2.5vw, 13px);
+        padding: 6px 10px;
+    }
+}
 
