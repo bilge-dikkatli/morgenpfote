@@ -1,6 +1,38 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://dog-coach.github.io/morgenpfote/</loc>
   </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/agility.html</loc>
+  </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/dogwalking.html</loc>
+  </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/index.html</loc>
+  </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/pfotenaktiv.html</loc>
+  </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/preise.html</loc>
+  </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/trainingsangebot%201.html</loc>
+  </url>
+
+  <url>
+    <loc>https://dog-coach.github.io/morgenpfote/Unterseiten/uebermich.html</loc>
+  </url>
+
 </urlset>
+
