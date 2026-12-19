@@ -1,0 +1,561 @@
+body {
+    background-color: #F9F7F0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    overflow-x: hidden;
+}
+
+
+.angebote-link {
+    position: absolute;
+    top: 30px;
+    right: 352px;
+    color: #55654B;
+    font-size: 20px;
+
+}
+
+.breitbild {
+    width: 100vw;
+    height: auto
+}
+
+p {
+    text-align: center;
+    font-size: 60px;
+    color: #55654B;
+    font-weight: 1000;
+    margin-top: 130px;
+    transform: translateX(-20px);
+
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    height: auto;
+    margin: 0;
+
+}
+
+.p1 {
+    text-align: center;
+    font-size: 45px;
+    color: #D6C3A5;
+    margin-top: 100px;
+    transform: translateX(-20px);
+}
+
+.zitat {
+
+    font-style: italic;
+    font-size: 35px;
+    color: #55654B;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+
+}
+
+.starttext {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 25px;
+    color: #55654B;
+    font-weight: 400;
+    margin-top: 30px;
+    margin-bottom: 100px;
+    line-height: 1.8;
+}
+
+.hinweis {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 25px;
+    color: #808080;
+    margin-top: 50px;
+
+}
+
+
+.motivationstext {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 25px;
+    color: #55654B;
+    font-weight: 700;
+    margin-top: 100px;
+    line-height: 1.5;
+}
+
+.training {
+    text-align: center;
+    font-size: 60px;
+    color: #55654B;
+    font-weight: 700;
+    margin-top: 100px;
+
+}
+
+.HundMensch {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 30px;
+    color: #D6C3A5;
+    font-weight: 700;
+    margin-top: 55px;
+}
+
+.dogwalking {
+
+    width: 100px;
+    height: 50px;
+    display: block;
+    cursor: pointer;
+}
+
+
+.text {
+    text-align: center;
+    font-size: 20px;
+    color: #808080;
+    font-weight: 200px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.bild1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.bild1 img {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+.bild1 a img {
+    transition: transform 0.3s ease;
+}
+
+.bild1 a:hover img {
+    transform: scale(1.08);
+}
+
+.dog {
+
+    font-size: 60px;
+    color: #55654B;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+    margin-bottom: 3%;
+
+
+}
+
+.bild2 {
+
+    display: block;
+    margin: 0 auto;
+}
+
+.text5 {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: #55654B;
+    font-weight: 450;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 2;
+
+}
+
+
+.grossertitel {
+
+    font-size: 25px;
+    color: #D6C3A5;
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 700;
+    margin-bottom: 0%;
+
+}
+
+.video1 {
+
+    font-size: 33px;
+    color: #D6C3A5;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+    margin-bottom: 0%;
+
+}
+
+.email {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 30px;
+    color: #899B9A;
+    font-weight: 700;
+    margin-top: 55px;
+}
+
+
+
+.mein-video {
+    width: 1000px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+}
+
+.weiter {
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: #D6C3A5;
+    font-weight: 700;
+    margin-top: 10px;
+
+
+}
+
+
+.index {
+
+    position: absolute;
+    top: 30px;
+    right: 525px;
+    color: #55654B;
+    font-size: 20px;
+
+
+}
+
+
+.emailadresse {
+
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #55654B;
+
+}
+
+.adresse {
+    position: absolute;
+    top: 180px;
+    left: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #8b6f47;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.adresse {
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+    transform-origin: left center;
+}
+
+.adresse:hover {
+    transform: scale(1.1);
+}
+
+.brief {
+    font-size: 20px;
+}
+
+.video5 {
+
+    font-size: 25px;
+    color: #D6C3A5;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 700;
+    margin-bottom: 0%;
+
+
+}
+
+.bild0 {
+
+    display: block;
+    width: 1000px;
+    height: auto;
+    margin: 0 auto;
+
+
+}
+
+.meistern {
+
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+
+}
+
+
+.ich {
+    position: absolute;
+    top: 30px;
+    right: 150px;
+    color: #55654B;
+    font-size: 20px;
+}
+
+.mich {
+    text-align: center;
+    color: #55654B;
+    font-size: 60px;
+    margin-top: 100px;
+}
+
+
+
+.kaestchen {
+    background-color: #fffdf9;
+    border: 2px solid #b69a7b;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px;
+    margin-top: 100px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+    background:
+        radial-gradient(at 15% 20%, #e0f5e9 0%, transparent 30%),
+        radial-gradient(at 85% 75%, #e0f5e9 0%, transparent 25%),
+        radial-gradient(at 75% 15%, #eaf8ef 0%, transparent 20%),
+        radial-gradient(at 25% 85%, #eaf8ef 0%, transparent 25%),
+        #fffdf9;
+}
+
+
+
+
+.hund {
+    text-align: center;
+    color: #55654B;
+    font-size: 20px;
+    margin-top: 3px;
+
+}
+
+.img {
+
+    display: block;
+    width: 600px;
+    height: auto;
+    margin: 0 auto;
+
+
+}
+
+.text6 {
+
+    text-align: center;
+    color: #55654B;
+    font-size: 25px;
+    margin-top: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.Fragen {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 15px;
+    color: #899B9A;
+    font-weight: 700;
+    margin-top: 100px;
+
+
+}
+
+.senden {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #55654B;
+
+}
+
+.preis {
+
+
+    position: absolute;
+    top: 30px;
+    right: 270px;
+    color: #55654B;
+    font-size: 20px;
+}
+
+
+.lösungen {
+
+
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 20px;
+    color: #55654B;
+    font-weight: 450;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 2;
+}
+
+.kontaktieren {
+
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #899B9A;
+}
+
+.info {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #55654B;
+
+
+}
+
+
+.picture {
+
+    display: block;
+    width: 700px;
+    height: auto;
+    margin: 0 auto;
+    margin-bottom: 30px;
+
+}
+
+.en {
+    display: none;
+}
+
+.home {
+
+    position: absolute;
+    top: 30px;
+    right: 450px;
+    color: #55654B;
+    font-size: 20px;
+}
+
+.sprachbutton {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    background: #55654B;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.sprachbutton6 {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    background: #55654B;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+.preis2 {
+
+    position: absolute;
+    top: 30px;
+    right: 260px;
+    color: #55654B;
+    font-size: 20px;
+}
+
+.angebote-link2 {
+    position: absolute;
+    top: 30px;
+    right: 338px;
+    color: #55654B;
+    font-size: 20px;
+
+}
+
+.location-text {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 545;
+    color: #4f391acf;
+    display: block;
+
+    margin-top: 200px;
+
+    z-index: 999;
+}
+
+
+.location-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.location-text {
+    transition: transform 0.25s ease;
+    transform-origin: left center;
+}
+
+.location-link:hover .location-text {
+    transform: scale(1.1);
+}
