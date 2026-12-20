@@ -567,6 +567,18 @@ p {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 ```css
 /* =====================================
    MORGENPFOTE – RESPONSIVE DESIGN
@@ -1074,3 +1086,100 @@ p {
 
 }
 ```
+/* =====================================
+   KOPFBEREICH – NUR CSS
+===================================== */
+
+/* QUERFORMAT */
+@media (orientation: landscape) {
+
+    .logo {
+        position: absolute;
+        top: 15px;
+        left: 20px;
+        width: 190px;
+        max-width: 20vw;
+        margin: 0;
+    }
+
+    .index,
+    .angebote-link,
+    .ich,
+    .preis {
+        position: absolute;
+        top: 35px;
+        right: auto;
+        display: inline-block;
+        white-space: nowrap;
+        font-size: clamp(12px, 1.3vw, 19px);
+    }
+
+    .index {
+        left: 240px;
+    }
+
+    .angebote-link {
+        left: 340px;
+    }
+
+    .ich {
+        left: 500px;
+    }
+
+    .preis {
+        left: 620px;
+    }
+
+    .adresse {
+        position: absolute;
+        top: 165px;
+        left: 20px;
+        margin: 0;
+        font-size: clamp(10px, 1vw, 14px);
+    }
+
+    .location-link {
+        position: absolute;
+        top: 195px;
+        left: 20px;
+    }
+
+    .location-text {
+        position: static;
+        margin: 0;
+        font-size: clamp(10px, 1vw, 13px);
+        text-align: left;
+    }
+}
+
+/* HOCHFORMAT */
+@media (orientation: portrait) {
+
+    .logo {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(160px, 35vw);
+        margin: 0 auto;
+    }
+
+    .index,
+    .angebote-link,
+    .ich,
+    .preis {
+        position: static;
+        display: inline-block;
+        font-size: clamp(10px, 2.5vw, 14px);
+        margin: 5px;
+    }
+
+    .adresse,
+    .location-link,
+    .location-text {
+        position: static;
+        display: block;
+        margin: 5px auto;
+        text-align: center;
+        font-size: clamp(10px, 2.5vw, 14px);
+    }
+}
