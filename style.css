@@ -577,8 +577,6 @@ p {
 
 
 
-
-
 ```css
 /* =====================================
    MORGENPFOTE – RESPONSIVE DESIGN
@@ -1086,11 +1084,20 @@ p {
 
 }
 ```
+
+
+
+
+
+
+
+
+
+
 /* =====================================
-   KOPFBEREICH – NUR CSS
+   KOPFBEREICH – QUERFORMAT
 ===================================== */
 
-/* QUERFORMAT */
 @media (orientation: landscape) {
 
     .logo {
@@ -1102,34 +1109,42 @@ p {
         margin: 0;
     }
 
+    /* Alle Seitenlinks nebeneinander */
     .index,
+    .home,
     .angebote-link,
+    .angebote-link2,
     .ich,
-    .preis {
+    .preis,
+    .preis2 {
         position: absolute;
         top: 35px;
         right: auto;
-        display: inline-block;
         white-space: nowrap;
         font-size: clamp(12px, 1.3vw, 19px);
+        margin: 0;
     }
 
-    .index {
-        left: 240px;
+    .index,
+    .home {
+        left: 250px;
     }
 
-    .angebote-link {
-        left: 340px;
+    .angebote-link,
+    .angebote-link2 {
+        left: 370px;
     }
 
     .ich {
-        left: 500px;
+        left: 550px;
     }
 
-    .preis {
-        left: 620px;
+    .preis,
+    .preis2 {
+        left: 690px;
     }
 
+    /* E-Mail direkt unter dem Logo */
     .adresse {
         position: absolute;
         top: 165px;
@@ -1138,6 +1153,7 @@ p {
         font-size: clamp(10px, 1vw, 14px);
     }
 
+    /* Ort direkt unter der E-Mail */
     .location-link {
         position: absolute;
         top: 195px;
@@ -1146,13 +1162,17 @@ p {
 
     .location-text {
         position: static;
+        display: block;
         margin: 0;
         font-size: clamp(10px, 1vw, 13px);
         text-align: left;
     }
 }
 
-/* HOCHFORMAT */
+/* =====================================
+   KOPFBEREICH – HOCHFORMAT
+===================================== */
+
 @media (orientation: portrait) {
 
     .logo {
@@ -1164,13 +1184,16 @@ p {
     }
 
     .index,
+    .home,
     .angebote-link,
+    .angebote-link2,
     .ich,
-    .preis {
+    .preis,
+    .preis2 {
         position: static;
         display: inline-block;
         font-size: clamp(10px, 2.5vw, 14px);
-        margin: 5px;
+        margin: 5px 8px;
     }
 
     .adresse,
@@ -1183,3 +1206,4 @@ p {
         font-size: clamp(10px, 2.5vw, 14px);
     }
 }
+
