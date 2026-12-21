@@ -575,6 +575,7 @@ p {
 
 
 
+
 /* ==================================================
    MORGENPFOTE – AUTOMATISCHE BILDSCHIRMANPASSUNG
    ================================================== */
@@ -585,23 +586,14 @@ p {
    Dein bisheriges CSS bleibt unverändert.
    ================================================== */
 
-@media screen and (orientation: landscape) {
-
-    /* Keine Änderungen am ursprünglichen Querformat */
-
-}
-
 
 /* ==================================================
    HOCHFORMAT
-   Automatische Anpassung an die Bildschirmbreite
    ================================================== */
 
 @media screen and (orientation: portrait) {
 
-    /* ------------------------------------------
-       1. ALLGEMEINE BILDSCHIRMANPASSUNG
-    ------------------------------------------ */
+    /* 1. ALLGEMEINE BILDSCHIRMANPASSUNG */
 
     *,
     *::before,
@@ -622,10 +614,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       2. NAVIGATION
-       Fünf gleich grosse Bereiche
-    ------------------------------------------ */
+    /* 2. NAVIGATION */
 
     .index,
     .home,
@@ -636,17 +625,51 @@ p {
     .preis2,
     .sprachbutton,
     .sprachbutton6 {
-        position: static;
-        display: inline-block;
-        box-sizing: border-box;
+        position: absolute;
+        top: 10px;
         width: 20%;
         margin: 0;
         padding: 10px 1px;
+        box-sizing: border-box;
         text-align: center;
         vertical-align: middle;
         white-space: normal;
         font-size: clamp(9px, 2.5vw, 15px);
         line-height: 1.3;
+    }
+
+    /* 1. Startseite / Home */
+    .index,
+    .home {
+        left: 0;
+    }
+
+    /* 2. Meine Angebote / Offerts */
+    .angebote-link,
+    .angebote-link2 {
+        left: 20%;
+    }
+
+    /* 3. Preise / Prices */
+    .preis,
+    .preis2 {
+        left: 40%;
+    }
+
+    /* 4. Über mich / About Me */
+    .ich {
+        left: 60%;
+    }
+
+    /* 5. Sprachbutton */
+    .sprachbutton,
+    .sprachbutton6 {
+        left: 80%;
+        background: #55654B;
+        color: white;
+        border-radius: 20px;
+        padding: 8px 1px;
+        cursor: pointer;
     }
 
     .index,
@@ -660,21 +683,8 @@ p {
         text-decoration: none;
     }
 
-    /* Sprachbutton */
 
-    .sprachbutton,
-    .sprachbutton6 {
-        background: #55654B;
-        color: white;
-        border-radius: 20px;
-        padding: 8px 1px;
-        cursor: pointer;
-    }
-
-
-    /* ------------------------------------------
-       3. LOGO
-    ------------------------------------------ */
+    /* 3. LOGO */
 
     .logo {
         position: static;
@@ -682,13 +692,11 @@ p {
         width: min(55vw, 230px);
         max-width: 230px;
         height: auto;
-        margin: 15px auto;
+        margin: 55px auto 15px;
     }
 
 
-    /* ------------------------------------------
-       4. E-MAIL UND STANDORT
-    ------------------------------------------ */
+    /* 4. E-MAIL UND STANDORT */
 
     .adresse {
         position: static;
@@ -718,9 +726,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       5. ÜBERSCHRIFTEN UND TEXTE
-    ------------------------------------------ */
+    /* 5. ÜBERSCHRIFTEN UND TEXTE */
 
     p {
         font-size: clamp(22px, 7vw, 40px);
@@ -780,10 +786,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       6. BILDER
-       Originale Proportionen beibehalten
-    ------------------------------------------ */
+    /* 6. BILDER */
 
     .breitbild,
     .bild0,
@@ -805,11 +808,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       7. ANGEBOTSBILDER
-       Untereinander, nicht schneiden,
-       nicht verzerren
-    ------------------------------------------ */
+    /* 7. ANGEBOTSBILDER */
 
     .bild1 {
         display: grid;
@@ -820,7 +819,6 @@ p {
         max-width: 100%;
         padding: 10px;
         margin: 0 auto;
-        box-sizing: border-box;
     }
 
     .bild1 img {
@@ -832,9 +830,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       8. VIDEOS
-    ------------------------------------------ */
+    /* 8. VIDEOS */
 
     .mein-video {
         display: block;
@@ -845,9 +841,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       9. KONTAKT UND E-MAIL-TEXTE
-    ------------------------------------------ */
+    /* 9. KONTAKT UND E-MAIL-TEXTE */
 
     .email,
     .emailadresse,
@@ -865,9 +859,7 @@ p {
     }
 
 
-    /* ------------------------------------------
-       10. KÄSTCHEN
-    ------------------------------------------ */
+    /* 10. KÄSTCHEN */
 
     .kaestchen {
         padding: 15px;
@@ -876,3 +868,4 @@ p {
     }
 
 }
+
