@@ -559,3 +559,270 @@ p {
 .location-link:hover .location-text {
     transform: scale(1.1);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   MORGENPFOTE – AUTOMATISCHE BILDSCHIRMANPASSUNG
+   ========================================== */
+
+
+/* ==========================================
+   QUERFORMAT
+   Original-CSS bleibt unverändert
+   ========================================== */
+
+@media screen and (orientation: landscape) {
+
+    /* Hier wird absichtlich nichts verändert.
+       Dein bisheriges Querformat bleibt bestehen. */
+
+}
+
+
+/* ==========================================
+   HOCHFORMAT
+   Automatische Anpassung für schmale Displays
+   ========================================== */
+
+@media screen and (orientation: portrait) {
+
+    /* Allgemeine Anpassung */
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* Navigation */
+    .index,
+    .home,
+    .angebote-link,
+    .angebote-link2,
+    .ich,
+    .preis,
+    .preis2 {
+        position: static;
+        display: inline-block;
+        font-size: clamp(9px, 2.5vw, 15px);
+        white-space: nowrap;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* Navigation gleichmässig über die Bildschirmbreite verteilen.
+       Gilt für die vorhandenen Links im HTML. */
+    body {
+        text-align: center;
+    }
+
+    .index,
+    .home {
+        margin: 8px 1.5vw;
+    }
+
+    .angebote-link,
+    .angebote-link2 {
+        margin: 8px 1.5vw;
+    }
+
+    .ich {
+        margin: 8px 1.5vw;
+    }
+
+    .preis,
+    .preis2 {
+        margin: 8px 1.5vw;
+    }
+
+    /* Logo */
+    .logo {
+        position: static;
+        display: block;
+        width: min(55vw, 230px);
+        max-width: 230px;
+        height: auto;
+        margin: 15px auto;
+    }
+
+    /* Sprachbutton */
+    .sprachbutton,
+    .sprachbutton6 {
+        position: static;
+        display: block;
+        margin: 10px auto;
+        font-size: 13px;
+        padding: 8px 16px;
+    }
+
+    /* E-Mail */
+    .adresse {
+        position: static;
+        display: block;
+        width: fit-content;
+        max-width: 95%;
+        margin: 8px auto;
+        font-size: clamp(11px, 3vw, 15px);
+        text-align: center;
+    }
+
+    /* Standort */
+    .location-link {
+        position: static;
+        display: block;
+        width: 100%;
+    }
+
+    .location-text {
+        position: static;
+        display: block;
+        width: 100%;
+        margin: 8px auto;
+        padding: 0 8px;
+        font-size: clamp(10px, 2.8vw, 14px);
+        text-align: center;
+        transform: none;
+    }
+
+    /* Überschriften und Texte */
+    p {
+        font-size: clamp(22px, 7vw, 40px);
+        margin-top: 45px;
+        transform: none;
+        padding: 0 10px;
+    }
+
+    .p1 {
+        font-size: clamp(22px, 6vw, 35px);
+        margin-top: 45px;
+        transform: none;
+    }
+
+    .zitat {
+        font-size: clamp(18px, 5vw, 28px);
+        margin-top: 45px;
+        padding: 0 12px;
+    }
+
+    .starttext,
+    .hinweis,
+    .motivationstext {
+        font-size: clamp(14px, 4vw, 20px);
+        padding: 0 15px;
+        margin-top: 30px;
+        line-height: 1.6;
+    }
+
+    .training,
+    .dog,
+    .mich {
+        font-size: clamp(28px, 8vw, 42px);
+        margin-top: 50px;
+        padding: 0 10px;
+    }
+
+    .HundMensch {
+        font-size: clamp(18px, 5vw, 25px);
+        margin-top: 35px;
+    }
+
+    .text,
+    .text5,
+    .text6,
+    .lösungen {
+        font-size: clamp(14px, 3.8vw, 18px);
+        padding: 0 12px;
+        line-height: 1.7;
+    }
+
+    .grossertitel,
+    .video1,
+    .video5 {
+        font-size: clamp(18px, 5vw, 25px);
+        padding: 0 10px;
+    }
+
+    /* Bilder */
+    .breitbild,
+    .bild0,
+    .picture,
+    .img {
+        display: block;
+        width: 95%;
+        max-width: 100%;
+        height: auto;
+        margin: 15px auto;
+    }
+
+    .bild2,
+    .dogwalking,
+    .meistern {
+        max-width: 90%;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Bildergalerie */
+    .bild1 {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 18px;
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    .bild1 img {
+        width: min(85vw, 320px);
+        height: 220px;
+        object-fit: cover;
+    }
+
+    /* Videos */
+    .mein-video {
+        display: block;
+        width: 95%;
+        max-width: 700px;
+        height: auto;
+        margin: 25px auto;
+    }
+
+    /* Kontakt und E-Mail-Texte */
+    .email,
+    .emailadresse,
+    .senden,
+    .kontaktieren,
+    .info,
+    .Fragen,
+    .weiter {
+        width: 95%;
+        max-width: 100%;
+        font-size: clamp(13px, 3.5vw, 20px);
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 8px;
+    }
+
+    /* Kästchen */
+    .kaestchen {
+        padding: 15px;
+        margin: 15px 8px;
+        margin-top: 40px;
+    }
+
+}
