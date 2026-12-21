@@ -1207,3 +1207,188 @@ p {
     }
 }
 
+
+
+/* =====================================
+   MORGENPFOTE – RESPONSIVE KOPFBEREICH
+===================================== */
+
+
+/* =====================================
+   1. SPRACHANZEIGE
+===================================== */
+
+.de {
+    display: initial;
+}
+
+.en {
+    display: none;
+}
+
+body.englisch .de {
+    display: none !important;
+}
+
+body.englisch .en {
+    display: initial !important;
+}
+
+
+/* =====================================
+   2. QUERFORMAT
+===================================== */
+
+@media (orientation: landscape) {
+
+    .logo {
+        position: absolute;
+        top: 15px;
+        left: 20px;
+        width: 190px;
+        max-width: 20vw;
+        margin: 0;
+    }
+
+    /* Unterseiten nebeneinander rechts vom Logo */
+    .index,
+    .home,
+    .angebote-link,
+    .angebote-link2,
+    .ich,
+    .preis,
+    .preis2 {
+        position: absolute;
+        top: 35px;
+        right: auto;
+        white-space: nowrap;
+        font-size: clamp(12px, 1.3vw, 19px);
+        margin: 0;
+    }
+
+    .index,
+    .home {
+        left: 250px;
+    }
+
+    .angebote-link,
+    .angebote-link2 {
+        left: 370px;
+    }
+
+    .ich {
+        left: 550px;
+    }
+
+    .preis,
+    .preis2 {
+        left: 690px;
+    }
+
+    /* E-Mail direkt unter dem Logo */
+    .adresse {
+        position: absolute;
+        top: 165px;
+        left: 20px;
+        margin: 0;
+        font-size: clamp(10px, 1vw, 14px);
+    }
+
+    /* Ort unter der E-Mail */
+    .location-link {
+        position: absolute;
+        top: 195px;
+        left: 20px;
+    }
+
+    .location-text {
+        position: static;
+        display: block;
+        margin: 0;
+        font-size: clamp(10px, 1vw, 13px);
+        text-align: left;
+    }
+}
+
+
+/* =====================================
+   3. HOCHFORMAT
+===================================== */
+
+@media (orientation: portrait) {
+
+    /* Navigation oberhalb des Logos */
+    .index,
+    .home,
+    .angebote-link,
+    .angebote-link2,
+    .ich,
+    .preis,
+    .preis2 {
+        position: static;
+        display: inline-block;
+        font-size: clamp(9px, 2.5vw, 14px);
+        margin: 0;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    /* Gleichmässige Verteilung */
+    nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 0;
+        width: 100%;
+        padding: 12px 5px;
+    }
+
+    /* Logo unter den Links */
+    .logo {
+        position: relative;
+        top: auto;
+        left: auto;
+        display: block;
+        width: min(160px, 35vw);
+        margin: 5px auto;
+    }
+
+    /* E-Mail und Ort unter dem Logo */
+    .adresse,
+    .location-link,
+    .location-text {
+        position: static;
+        display: block;
+        margin: 5px auto;
+        text-align: center;
+        font-size: clamp(10px, 2.5vw, 14px);
+    }
+}
+
+
+/* =====================================
+   4. ANGEBOTSBILDER IM HOCHFORMAT
+===================================== */
+
+@media (orientation: portrait) {
+
+    .bild1 {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 18px;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .bild1 img {
+        width: min(280px, 85vw);
+        height: 220px;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+
