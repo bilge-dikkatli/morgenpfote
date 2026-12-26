@@ -40,5 +40,9 @@ Woche 6: Langsam zu ende kommen: Alle Dokumentationen beenden und alles fertigst
 
 
 
+KI: Optimierung der Website (Dezember 2026) – Tippfehler korrigiert, Startbild verkleinert, eigene Seitentitel und Beschreibungen für Suchmaschinen, Hauptüberschrift auf der Startseite, Bildbeschreibungen (alt), Video-Ladeverhalten und Vorschaubild. Offene Vorschläge siehe VERBESSERUNGEN.md
+
+
+
 
 
